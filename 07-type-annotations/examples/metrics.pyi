@@ -1,0 +1,3 @@
+from collections.abc import Sequence
+
+def accuracy(expected: Sequence[str], predicted: Sequence[str]) -> float: ...

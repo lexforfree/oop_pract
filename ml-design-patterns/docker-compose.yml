@@ -1,0 +1,13 @@
+services:
+  app:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./src:/app/src
+      - ./tests:/app/tests
+      - ./examples:/app/examples
+      - ./artifacts:/app/artifacts
+    working_dir: /app
+    environment:
+      - PYTHONPATH=/app/src

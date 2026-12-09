@@ -1,32 +1,43 @@
-# Python
+# Python bytecode and caches
 __pycache__/
 *.py[cod]
-*.so
-*.egg-info/
-.eggs/
+*$py.class
+.Python
 .pytest_cache/
 .mypy_cache/
 .ruff_cache/
+.dmypy.json
+dmypy.json
+.coverage
+.coverage.*
+htmlcov/
 
-# Virtual environments
+# Virtual environments and local environment files
 .venv/
 venv/
-env/
-*.venv/
+ENV/
+.env
+.env.*
+!.env.example
 
-# IDE/editor
+# Build and packaging output
+build/
+dist/
+*.egg-info/
+
+# Editors and operating systems
 .vscode/
 .idea/
 *.swp
 *.swo
-
-# OS
+*~
 .DS_Store
 Thumbs.db
 
-# Project-specific generated files
-.pyc
-*.log
-
-# uv
-.uv_cache/
+# Local ML experiment outputs
+/artifacts/*
+!/artifacts/.gitkeep
+/ml-design-patterns/artifacts/*
+!/ml-design-patterns/artifacts/.gitkeep
+*.pkl
+*.joblib
